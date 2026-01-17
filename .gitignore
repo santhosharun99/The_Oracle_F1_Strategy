@@ -1,0 +1,23 @@
+# Environment
+venv/
+.env
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/*.csv
+data/*.db
+data/f1_strategy.db
+openf1/
+
+# Caches
+/tmp/fastf1_cache
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
